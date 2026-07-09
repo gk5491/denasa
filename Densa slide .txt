@@ -1,0 +1,104 @@
+<!-- Start -->
+  <section class="project-section pt-100 pb-100">
+    <div class="container">
+      <div class="section-title text-center">
+        <span>Our Projects</span>
+        <h2>We Have Some Completed Projects</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+          magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+      </div>
+      <div class="slick-slider project-slider">
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/hamlai2.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Hamlai Indstries Pvt Ltd</p>
+              <a href="#."><i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/nivea3.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Nivea India Pvt. Ltd.</p>
+              <a href="#."><i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/welspun.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Welspun Flooring Pvt. Ltd</p>
+              <a href="#."><i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/indus.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Indus International Pvt. School (Pune)</p>
+              <a href="#."><i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/marico2.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Marico Ltd.</p>
+              <a href="#."><i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/cocacola2.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Hindustan Coca Cola Beverages Pvt. Ltd.</p>
+              <a href="#."><i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="gal-item">
+            <!-- GALLERY IMAGE -->
+            <img src="https://www.denasabuildcon.com/images/gallery/toi.jpg" alt="" class="img-fluid">
+            <!-- Hover Info -->
+            <div class="hover-info">
+              <h6>Construction</h6>
+              <p> Times Of India (Through MVPL)</p>
+              <a href="#."><i class="fas fa-arrow-right"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-btn text-center">
+        <p>Visit Our All Projects. <a href="project.html">View More</a></p>
+        <BR>
+      </div>
+    </div>
+  </section>
+  <!-- End-->

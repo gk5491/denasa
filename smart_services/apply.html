@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form with File Upload</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .form-container label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .form-container input[type="text"], 
+        .form-container input[type="email"],
+        .form-container input[type="file"]
+         {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .form-container textarea{
+            width: 80%;
+            padding: 40px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+
+        }
+
+        .form-container button {
+            padding: 12px 20px;
+            background-color: #6579eb;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .form-container button:hover {
+            background-color: #6487e7;
+        }
+        .button1{
+            align-items: center;
+            padding: 280px;
+            padding-top: 150px;
+            font-size: 20px;
+        }
+      
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>File Upload Form</h2>
+    <form action="/career.php" method="POST" enctype="multipart/form-data">
+        <!-- Name input -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        
+        <!-- Email input -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+
+        <label for="contact">Contact</label>
+        <input type="text" id="contact" name="contact" required placeholder="Enter your number">
+
+        <label for="abtyou">About yourself</label>
+        <textarea  id="abtyou" name="abtyou" required placeholder="Describe yourself in few words"></textarea>
+
+           <!-- File upload input -->
+        <label for="file-upload">Upload File</label>
+        <input type="file" id="file-upload" name="file" required>        
+
+        <!-- Submit button -->
+        <button type="submit" value="submit">Submit</button>
+          
+   
+     
+    </form>
+</div>
+<!-- <a id="btn" class="button1" href="index.html">Back to Home page</a> -->
+<!-- <button type="submit" href="index.html">Back to Home Page</button> -->
+</body>
+</html>
